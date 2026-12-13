@@ -1,0 +1,21 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "Light",
+  "color": {
+    "text-primary": "#0F172A",
+    "text-secondary": "#475569",
+    "text-muted": "#64748B",
+    "text-inverse": "#FFFFFF",
+    "surface-canvas": "#F8FAFC",
+    "surface-default": "#FFFFFF",
+    "surface-subtle": "#F1F5F9",
+    "border-default": "#E2E8F0",
+    "border-strong": "#CBD5E1",
+    "action-primary": "#2563EB",
+    "action-primary-hover": "#1D4ED8",
+    "focus": "#3B82F6",
+    "status-success": "#15803D",
+    "status-warning": "#B45309",
+    "status-danger": "#B91C1C"
+  }
+}
