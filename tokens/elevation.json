@@ -1,0 +1,14 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "elevation": {
+    "none": "none",
+    "sm": "0 1px 2px 0 #0F172A14",
+    "md": "0 4px 8px -2px #0F172A1A",
+    "lg": "0 12px 24px -4px #0F172A1F"
+  },
+  "usage": {
+    "sm": "Subtle separation for controls and compact cards.",
+    "md": "Raised cards, menus, and popovers.",
+    "lg": "Dialogs and high-emphasis floating surfaces."
+  }
+}
