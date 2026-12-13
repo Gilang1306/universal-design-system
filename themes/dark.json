@@ -1,0 +1,21 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "Dark",
+  "color": {
+    "text-primary": "#F8FAFC",
+    "text-secondary": "#CBD5E1",
+    "text-muted": "#94A3B8",
+    "text-inverse": "#0F172A",
+    "surface-canvas": "#020617",
+    "surface-default": "#0F172A",
+    "surface-subtle": "#1E293B",
+    "border-default": "#334155",
+    "border-strong": "#475569",
+    "action-primary": "#3B82F6",
+    "action-primary-hover": "#60A5FA",
+    "focus": "#60A5FA",
+    "status-success": "#4ADE80",
+    "status-warning": "#FBBF24",
+    "status-danger": "#F87171"
+  }
+}
