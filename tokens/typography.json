@@ -1,0 +1,18 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "fontFamily": {
+    "body": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+    "code": { "$type": "fontFamily", "$value": "{font.family.mono}" }
+  },
+  "fontWeight": {
+    "regular": { "$type": "fontWeight", "$value": 400 },
+    "medium": { "$type": "fontWeight", "$value": 500 },
+    "semibold": { "$type": "fontWeight", "$value": 600 },
+    "bold": { "$type": "fontWeight", "$value": 700 }
+  },
+  "lineHeight": {
+    "tight": { "$type": "number", "$value": 1.25 },
+    "normal": { "$type": "number", "$value": 1.5 },
+    "relaxed": { "$type": "number", "$value": 1.7 }
+  }
+}
