@@ -1,0 +1,35 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "color": {
+    "text": {
+      "primary": { "$type": "color", "$value": "{color.neutral.900}" },
+      "secondary": { "$type": "color", "$value": "{color.neutral.600}" },
+      "muted": { "$type": "color", "$value": "{color.neutral.500}" },
+      "inverse": { "$type": "color", "$value": "{color.neutral.0}" }
+    },
+    "surface": {
+      "canvas": { "$type": "color", "$value": "{color.neutral.50}" },
+      "default": { "$type": "color", "$value": "{color.neutral.0}" },
+      "subtle": { "$type": "color", "$value": "{color.neutral.100}" },
+      "raised": { "$type": "color", "$value": "{color.neutral.0}" }
+    },
+    "border": {
+      "default": { "$type": "color", "$value": "{color.neutral.200}" },
+      "strong": { "$type": "color", "$value": "{color.neutral.300}" }
+    },
+    "action": {
+      "primary": { "$type": "color", "$value": "{color.blue.600}" },
+      "primaryHover": { "$type": "color", "$value": "{color.blue.700}" },
+      "focus": { "$type": "color", "$value": "{color.blue.500}" }
+    },
+    "status": {
+      "success": { "$type": "color", "$value": "{color.green.700}" },
+      "warning": { "$type": "color", "$value": "{color.amber.700}" },
+      "danger": { "$type": "color", "$value": "{color.red.700}" }
+    }
+  },
+  "typography": {
+    "family": { "$type": "fontFamily", "$value": "{font.family.sans}" },
+    "mono": { "$type": "fontFamily", "$value": "{font.family.mono}" }
+  }
+}
